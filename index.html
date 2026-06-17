@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="오직 뷰티만을 연구하는 BEAULAB의 프리미엄 브랜드 웹사이트"
+    />
+    <title>BEAULAB | 오직 뷰티만을 연구합니다</title>
+    <link rel="preload" href="assets/video-poster.png" as="image" />
+    <link rel="preload" href="assets/logo.png" as="image" />
+    <link rel="stylesheet" href="styles.css?v=20260617-11" />
+  </head>
+  <body>
+    <div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="BEAULAB 홈으로 이동">
+        <img src="assets/logo.png" alt="BEAULAB" />
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="메뉴 열기"
+        aria-expanded="false"
+        data-menu-toggle
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" aria-label="주요 메뉴" data-nav>
+        <a href="#film">Brand Film</a>
+        <a href="#manifesto">Manifesto</a>
+        <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
+        <a href="#stories">Stories</a>
+      </nav>
+
+      <a class="header-cta" href="#contact">
+        <span class="button-icon" aria-hidden="true">→</span>
+        제휴 문의
+      </a>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Beauty Research Platform</p>
+          <h1 id="hero-title">BEAULAB</h1>
+          <p class="hero-statement">오직 뷰티만을 연구합니다.</p>
+          <p class="hero-description">
+            탐색, 비교, 상담, 후기까지 흩어진 뷰티 의사결정을 하나의 정교한 경험으로
+            연결하는 프리미엄 뷰티 리서치 플랫폼입니다.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#film">
+              <span class="button-icon" aria-hidden="true">▶</span>
+              영상 보기
+            </a>
+            <a class="button button-secondary" href="#research">
+              <span class="button-icon" aria-hidden="true">⌁</span>
+              연구 방식
+            </a>
+          </div>
+        </div>
+
+        <section id="film" class="film-section reveal" aria-label="브랜드 필름">
+          <div class="film-meta">
+            <span>Brand Film</span>
+            <span data-film-status>Poster Mode</span>
+            <span>BEAULAB 2026</span>
+          </div>
+
+          <div class="film-shell">
+            <aside class="film-side-panel" aria-label="영상 핵심 메시지">
+              <span>01</span>
+              <strong>Beauty decisions need proof, not noise.</strong>
+              <p>과장된 광고보다 검증 가능한 정보 신호를 먼저 보여줍니다.</p>
+            </aside>
+
+            <div class="film-frame">
+              <video
+                class="film-video"
+                data-video-slot
+                data-src="assets/brand-film.mp4"
+                poster="assets/video-poster.png"
+                muted
+                playsinline
+                preload="metadata"
+                aria-label="BEAULAB 브랜드 영상"
+              ></video>
+              <div class="film-scanline" aria-hidden="true"></div>
+              <div class="film-overlay" data-video-overlay>
+                <button
+                  class="play-control"
+                  type="button"
+                  aria-label="영상 재생"
+                  data-video-control
+                >
+                  <span aria-hidden="true">▶</span>
+                </button>
+                <div>
+                <p><span>오직 뷰티만을</span><span>연구하는 방식</span></p>
+                  <span>브랜드 필름이 들어갈 메인 영상 영역입니다.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-signal reveal" aria-label="뷰랩 핵심 지표">
+            <div>
+              <strong>4.8</strong>
+              <span>review signal</span>
+            </div>
+            <div>
+              <strong>3-step</strong>
+              <span>decision flow</span>
+            </div>
+            <div>
+              <strong>Only</strong>
+              <span>beauty focus</span>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <section id="manifesto" class="manifesto-section" aria-labelledby="manifesto-title">
+        <div class="manifesto-copy reveal">
+          <p class="eyebrow">Manifesto</p>
+          <h2 id="manifesto-title">
+            뷰티 선택은 감이 아니라, 비교 가능한 신뢰의 문제입니다.
+          </h2>
+        </div>
+
+        <div class="principle-grid">
+          <article class="principle-card reveal">
+            <span>01</span>
+            <h3>정보 밀도</h3>
+            <p>가격, 부위, 후기, 상담 가능 여부를 같은 기준으로 정렬합니다.</p>
+          </article>
+          <article class="principle-card reveal">
+            <span>02</span>
+            <h3>결정 흐름</h3>
+            <p>탐색에서 상담까지 사용자가 멈추는 지점을 줄이는 구조를 만듭니다.</p>
+          </article>
+          <article class="principle-card reveal">
+            <span>03</span>
+            <h3>브랜드 안전감</h3>
+            <p>밝은 장식보다 정돈된 신뢰감과 명확한 선택 근거를 우선합니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="research" class="section research-section" aria-labelledby="research-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Research Stack</p>
+          <h2 id="research-title">뷰티 의사결정에 필요한 신호만 남깁니다.</h2>
+          <p>
+            사용자가 실제로 비교하는 기준을 중심에 두고, 불필요한 장식과 중복 정보를
+            걷어낸 프리미엄 UX 구조입니다.
+          </p>
+        </div>
+
+        <div class="tab-layout">
+          <div class="tab-controls reveal" role="tablist" aria-label="리서치 항목">
+            <button
+              id="tab-data"
+              class="tab-control is-active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-data"
+              data-tab="data"
+            >
+              <span>01</span>
+              데이터
+            </button>
+            <button
+              id="tab-curation"
+              class="tab-control"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-curation"
+              data-tab="curation"
+            >
+              <span>02</span>
+              큐레이션
+            </button>
+            <button
+              id="tab-trust"
+              class="tab-control"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-trust"
+              data-tab="trust"
+            >
+              <span>03</span>
+              신뢰
+            </button>
+          </div>
+
+          <div class="tab-panels reveal">
+            <article
+              id="panel-data"
+              class="tab-panel is-active"
+              role="tabpanel"
+              aria-labelledby="tab-data"
+              data-panel="data"
+            >
+              <div>
+                <h3>후기와 가격을 같은 맥락에서 비교</h3>
+                <p>
+                  점수 하나로 결정을 유도하지 않고, 부위·시술·상담 가능성까지 한 화면에서
+                  판단하게 설계합니다.
+                </p>
+                <ul>
+                  <li>리뷰 신호와 상담 CTA 동시 노출</li>
+                  <li>가격 정보의 시각적 우선순위 정리</li>
+                  <li>모바일 탐색에 맞춘 짧은 카드 구조</li>
+                </ul>
+              </div>
+              <aside class="panel-stat">
+                <strong>Signal density</strong>
+                <span>후기, 가격, 상담 가능 여부를 분리해 읽히게 합니다.</span>
+              </aside>
+            </article>
+
+            <article
+              id="panel-curation"
+              class="tab-panel"
+              role="tabpanel"
+              aria-labelledby="tab-curation"
+              data-panel="curation"
+              hidden
+            >
+              <div>
+                <h3>사용자 목적에 맞춘 탐색 흐름</h3>
+                <p>
+                  눈, 코, 윤곽, 피부처럼 관심사가 명확한 사용자가 빠르게 범위를 좁힐 수 있게
+                  카테고리 구조를 전면에 둡니다.
+                </p>
+                <ul>
+                  <li>부위별 콘텐츠 흐름</li>
+                  <li>상담 전환을 고려한 정보 배치</li>
+                  <li>과장된 카피보다 선택 근거 중심</li>
+                </ul>
+              </div>
+              <aside class="panel-stat">
+                <strong>Personal path</strong>
+                <span>사용 목적별로 탐색 단계를 짧고 분명하게 만듭니다.</span>
+              </aside>
+            </article>
+
+            <article
+              id="panel-trust"
+              class="tab-panel"
+              role="tabpanel"
+              aria-labelledby="tab-trust"
+              data-panel="trust"
+              hidden
+            >
+              <div>
+                <h3>고관여 서비스에 필요한 안정감</h3>
+                <p>
+                  뷰티 의료·시술 정보는 작은 불신도 이탈로 이어집니다. 그래서 시각적 신뢰와
+                  정보 검증감을 동시에 강화합니다.
+                </p>
+                <ul>
+                  <li>검증 배지와 후기 맥락 분리</li>
+                  <li>병원 정보와 전문 영역 명확화</li>
+                  <li>불필요한 압박형 CTA 최소화</li>
+                </ul>
+              </div>
+              <aside class="panel-stat">
+                <strong>Trust layer</strong>
+                <span>선택 전에 확인해야 할 근거를 반복적으로 노출합니다.</span>
+              </aside>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section experience-section" aria-labelledby="experience-title">
+        <div class="section-heading align-left reveal">
+          <p class="eyebrow">Experience</p>
+          <h2 id="experience-title">모바일 서비스의 속도감, 브랜드 사이트의 깊이감.</h2>
+          <p>
+            팀 브랜딩 흐름을 차용하되, 뷰랩은 실제 서비스가 눈에 보이는 화면 중심의
+            구성을 사용했습니다.
+          </p>
+        </div>
+
+        <div class="image-led-grid">
+          <figure class="feature-visual wide reveal">
+            <img src="assets/hero-phone.jpg" alt="BEAULAB 앱 화면과 브랜드 아이콘" />
+            <figcaption>
+              <strong>Beauty-first interface</strong>
+              <span>앱의 핵심 화면을 첫 인상으로 노출</span>
+            </figcaption>
+          </figure>
+          <article class="feature-tile reveal">
+            <span class="tile-index">01</span>
+            <h3>첫 화면에서 서비스 정체성 확인</h3>
+            <p>브랜드 로고만 보이는 랜딩이 아니라, 실제 앱 경험을 즉시 보여줍니다.</p>
+          </article>
+          <article class="feature-tile reveal">
+            <span class="tile-index">02</span>
+            <h3>카드형 정보 구조</h3>
+            <p>시술, 병원, 후기, 상담 정보를 같은 리듬으로 읽히게 정리했습니다.</p>
+          </article>
+          <figure class="feature-visual reveal">
+            <img src="assets/partner-cards.png" alt="병원 및 상담 카드 UI" />
+            <figcaption>
+              <strong>Partner trust layer</strong>
+              <span>병원 정보와 전문 영역의 빠른 인지</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section system-section" aria-labelledby="system-title">
+        <div class="system-heading reveal">
+          <p class="eyebrow">System</p>
+          <h2 id="system-title">탐색, 비교, 상담을 하나의 브랜드 언어로 묶었습니다.</h2>
+        </div>
+        <div class="process-grid">
+          <article class="process-card reveal">
+            <span>Discover</span>
+            <h3>관심 부위 탐색</h3>
+            <p>카테고리와 검색을 전면에 두어 첫 진입의 부담을 낮춥니다.</p>
+          </article>
+          <article class="process-card reveal">
+            <span>Compare</span>
+            <h3>후기와 가격 비교</h3>
+            <p>비용, 만족도, 사진 후기의 우선순위를 명확히 분리합니다.</p>
+          </article>
+          <article class="process-card reveal">
+            <span>Consult</span>
+            <h3>상담 전환</h3>
+            <p>결정을 강요하기보다 근거가 쌓인 뒤 자연스럽게 연결합니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="stories" class="section stories-section" aria-labelledby="stories-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Stories</p>
+          <h2 id="stories-title">실제 사용 장면이 브랜드를 설명합니다.</h2>
+          <p>
+            스토리 카드는 인터뷰·후기·캠페인 랜딩으로 확장 가능한 구조로 만들었습니다.
+          </p>
+        </div>
+
+        <div class="carousel-toolbar reveal">
+          <div class="carousel-count" aria-live="polite">
+            <span data-current-slide>01</span>
+            <span>/</span>
+            <span>05</span>
+          </div>
+          <div class="carousel-actions">
+            <button class="icon-button" type="button" aria-label="이전 스토리" data-carousel-prev>
+              ←
+            </button>
+            <button class="icon-button" type="button" aria-label="다음 스토리" data-carousel-next>
+              →
+            </button>
+          </div>
+        </div>
+
+        <div class="story-rail reveal" data-story-rail>
+          <article class="story-card">
+            <img src="assets/story-01.png" alt="뷰티 후기 화면 예시" />
+            <div>
+              <span>Review Flow</span>
+              <h3>후기 기반 탐색을 더 선명하게</h3>
+            </div>
+          </article>
+          <article class="story-card">
+            <img src="assets/story-02.png" alt="상담 과정 화면 예시" />
+            <div>
+              <span>Consult Flow</span>
+              <h3>상담 전 필요한 정보를 먼저 정리</h3>
+            </div>
+          </article>
+          <article class="story-card">
+            <img src="assets/story-03.png" alt="뷰티 콘텐츠 화면 예시" />
+            <div>
+              <span>Personal Fit</span>
+              <h3>개인의 목적에 맞춘 콘텐츠 흐름</h3>
+            </div>
+          </article>
+          <article class="story-card">
+            <img src="assets/story-04.png" alt="앱 서비스 화면 예시" />
+            <div>
+              <span>UX Detail</span>
+              <h3>짧은 화면 안에서 충분한 판단 제공</h3>
+            </div>
+          </article>
+          <article class="story-card">
+            <img src="assets/story-05.png" alt="큐레이션 화면 예시" />
+            <div>
+              <span>Curation</span>
+              <h3>정보 과밀을 줄이는 큐레이션</h3>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section proof-section" aria-labelledby="proof-title">
+        <div class="proof-visual reveal" aria-label="BEAULAB 검증 플로우 프리뷰">
+            <div class="trust-console" aria-hidden="true">
+              <div class="trust-console-top">
+                <span>신뢰 지표</span>
+                <span>실시간 검토</span>
+              </div>
+              <div class="trust-score">
+                <div>
+                  <span>판단 선명도</span>
+                  <strong>92</strong>
+                </div>
+              <small>후기·가격·상담 신호 정렬</small>
+            </div>
+            <div class="trust-flow">
+              <span class="is-active">탐색 의도</span>
+              <span>병원 맥락</span>
+              <span>상담 준비</span>
+            </div>
+            <div class="trust-feed">
+              <div>
+                <span>후기 신뢰도</span>
+                <strong>확신 높음</strong>
+              </div>
+              <div>
+                <span>가격 범위</span>
+                <strong>비교 명확</strong>
+              </div>
+              <div>
+                <span>상담 동선</span>
+                <strong>전환 준비</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="proof-copy reveal">
+          <p class="eyebrow">신뢰 설계</p>
+          <h2 id="proof-title">신뢰는 선언이 아니라 화면에서 반복되는 증거입니다.</h2>
+          <p>
+            검증 신호, 병원 정보, 후기 맥락, 상담 가능성을 반복적으로 보여줘 사용자가
+            불확실성을 낮추도록 설계했습니다.
+          </p>
+          <div class="proof-list">
+            <span>검증 신호</span>
+            <span>상담 맥락</span>
+            <span>후기 구조</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section" aria-labelledby="contact-title">
+        <img src="assets/consult-bg.jpg" alt="" aria-hidden="true" />
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Partner With BEAULAB</p>
+          <h2 id="contact-title">뷰티 경험을 더 정교하게 만들 준비가 됐다면.</h2>
+          <p>
+            서비스 소개, 브랜드 필름, 파트너 제안, 캠페인 랜딩까지 같은 톤으로 확장할 수
+            있는 베이스입니다.
+          </p>
+          <div class="contact-actions">
+            <a class="button button-primary" href="mailto:hello@beaulab.co.kr">
+              <span class="button-icon" aria-hidden="true">@</span>
+              문의하기
+            </a>
+            <a class="button button-ghost" href="#film">
+              <span class="button-icon" aria-hidden="true">↗</span>
+              브랜드 필름
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer" class="site-footer" aria-labelledby="footer-title">
+      <div class="footer-inner">
+        <div class="footer-copy">
+          <div class="footer-brand-block">
+            <img src="assets/logo.png" alt="BEAULAB" />
+            <h2 id="footer-title">뷰랩</h2>
+            <p>오직 뷰티만을 연구합니다.</p>
+          </div>
+
+          <div class="footer-meta">
+            <p>사업자등록번호 : 정보 입력 필요</p>
+            <p>주소 : 정보 입력 필요</p>
+            <p>Fax : 정보 입력 필요 <span aria-hidden="true">|</span> contact@beaulab.co.kr</p>
+          </div>
+
+          <nav class="footer-links" aria-label="푸터 정책 링크">
+            <a href="#home">개인정보 처리방침</a>
+            <a href="#home">서비스 이용약관</a>
+            <a href="#contact">제휴 문의</a>
+          </nav>
+        </div>
+
+        <div class="footer-social" aria-label="소셜 링크">
+          <a href="#home" aria-label="페이스북">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M14.3 8.1h2.1V4.7c-.4-.1-1.7-.2-3.1-.2-3.1 0-5.2 1.9-5.2 5.4v3H4.8v3.8h3.3v8.8h4.1v-8.8h3.2l.5-3.8h-3.7v-2.6c0-1.1.3-2.2 2.1-2.2Z" />
+            </svg>
+          </a>
+          <a href="#home" aria-label="인스타그램">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7.8 2.8h8.4c2.8 0 5 2.2 5 5v8.4c0 2.8-2.2 5-5 5H7.8c-2.8 0-5-2.2-5-5V7.8c0-2.8 2.2-5 5-5Zm0 1.9a3.1 3.1 0 0 0-3.1 3.1v8.4a3.1 3.1 0 0 0 3.1 3.1h8.4a3.1 3.1 0 0 0 3.1-3.1V7.8a3.1 3.1 0 0 0-3.1-3.1H7.8Zm4.2 3.4a3.9 3.9 0 1 1 0 7.8 3.9 3.9 0 0 1 0-7.8Zm0 1.9a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm4.2-2.4a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2Z" />
+            </svg>
+          </a>
+          <a href="#home" aria-label="유튜브">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21.6 7.3a3 3 0 0 0-2.1-2.1C17.7 4.7 12 4.7 12 4.7s-5.7 0-7.5.5a3 3 0 0 0-2.1 2.1C1.9 9.1 1.9 12 1.9 12s0 2.9.5 4.7a3 3 0 0 0 2.1 2.1c1.8.5 7.5.5 7.5.5s5.7 0 7.5-.5a3 3 0 0 0 2.1-2.1c.5-1.8.5-4.7.5-4.7s0-2.9-.5-4.7ZM10 15.2V8.8l5.3 3.2-5.3 3.2Z" />
+            </svg>
+          </a>
+          <a href="#home" aria-label="브랜드">B</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js?v=20260617-5"></script>
+  </body>
+</html>
